@@ -15,7 +15,7 @@ dotnet-10-v2
 > Error is thrown `No parameterless constructor defined for type 'System.Collections.Immutable.ImmutableList1'[System.String]'.`  
 
 dotnet-10-v3
-> Removed attribute and declared `jsonb` columns in DbContext
-> Run app to insert car in the db
-> Successfully added but only saved `capacity` property of the list
-> When retrieving cars all properties are empty
+> Removed attribute and declared `jsonb` columns in DbContext  
+> Run app to insert car in the db  
+> Successfully added but only saved `capacity` property of the list  
+> When retrieving cars all properties are empty  
