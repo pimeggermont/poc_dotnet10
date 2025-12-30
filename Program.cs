@@ -31,7 +31,6 @@ await context.Database.EnsureCreatedAsync();
 // Create a car with immutable collections
 var car = new Car
 {
-    Id = 1,
     Windows = ImmutableHashSet.Create("Front", "Rear"),
     Wheels = ImmutableHashSet.Create(new Wheel { Size = 1 }, new Wheel { Size = 2 }, new Wheel { Size = 3 }, new Wheel { Size = 4 }),
     Doors = ImmutableList.Create(new Door { Id = 1 }, new Door { Id = 2 }),
